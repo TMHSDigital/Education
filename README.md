@@ -117,9 +117,6 @@
   <a href="https://www.linkedin.com/company/tm-hospitality-strategies/?viewAsMember=true" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="TMHS LinkedIn">
   </a>
-  <a href="https://github.com/TMHSDigital" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Personal LinkedIn">
-  </a>
 </p>
 
 <p align="center">
